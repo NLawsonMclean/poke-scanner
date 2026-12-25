@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "dest": "UK",
-  "fx_note": "USD->GBP 0.784, JPY->GBP 0.0048",
+  "fx_note": "USD->GBP 0.782, JPY->GBP 0.0048",
   "cards": [
     {
       "query": "Slowpoke Neo Genesis 73 1st Edition",
       "name": "Slowpoke",
       "set": "Neo Genesis 73/111 \u00b7 1st Ed",
       "note": "Komiya",
-      "median_gbp": 21,
+      "median_gbp": 20,
       "cheapest_gbp": 4,
       "auction": null,
       "bin": {
-        "count": 19,
-        "median_gbp": 21,
+        "count": 18,
+        "median_gbp": 20,
         "cheapest_gbp": 4,
         "url": "https://www.ebay.com/itm/297861312766?_skw=Slowpoke+Neo+Genesis+73+1st+Edition&hash=item4559eaf0fe:g:qSsAAeSwE6dpRpIj",
         "bids": 0,
         "ends": ""
       },
-      "listings": 19,
+      "listings": 18,
       "deal_count": 4,
-      "best_discount_pct": 81,
+      "best_discount_pct": 80,
       "best_url": "https://www.ebay.com/itm/297861312766?_skw=Slowpoke+Neo+Genesis+73+1st+Edition&hash=item4559eaf0fe:g:qSsAAeSwE6dpRpIj",
       "image": "https://i.ebayimg.com/images/g/qSsAAeSwE6dpRpIj/s-l225.jpg",
       "ref_image": "https://images.pokemontcg.io/neo1/73.png",
@@ -36,10 +36,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 14.93
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 15.49
@@ -275,6 +271,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 21.42
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 20.48
         }
       ]
     },
@@ -287,15 +287,15 @@
       "cheapest_gbp": 3,
       "auction": null,
       "bin": {
-        "count": 46,
+        "count": 43,
         "median_gbp": 9,
         "cheapest_gbp": 3,
         "url": "https://www.ebay.com/itm/224856423611?_skw=Pokemon+March+Neo+Genesis+102+1st+Edition&hash=item345a7cbcbb:g:db0AAOSwatJiGTte",
         "bids": 0,
         "ends": ""
       },
-      "listings": 46,
-      "deal_count": 14,
+      "listings": 43,
+      "deal_count": 13,
       "best_discount_pct": 65,
       "best_url": "https://www.ebay.com/itm/224856423611?_skw=Pokemon+March+Neo+Genesis+102+1st+Edition&hash=item345a7cbcbb:g:db0AAOSwatJiGTte",
       "image": "https://i.ebayimg.com/images/g/db0AAOSwatJiGTte/s-l225.jpg",
@@ -311,10 +311,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 7.36
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 7.3
@@ -550,6 +546,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 9.4
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 8.6
         }
       ]
     },
@@ -558,12 +558,12 @@
       "name": "Delibird",
       "set": "Neo Revelation 5/64 \u00b7 Holo \u00b7 1st Ed",
       "note": "Komiya",
-      "median_gbp": 124,
+      "median_gbp": 123,
       "cheapest_gbp": 81,
       "auction": null,
       "bin": {
         "count": 7,
-        "median_gbp": 124,
+        "median_gbp": 123,
         "cheapest_gbp": 81,
         "url": "https://www.ebay.com/itm/198780685323?_skw=Delibird+Neo+Revelation+5%2F64+Holo+1st+Edition&hash=item2e48408c0b:g:01QAAeSwX~Nq7~Zi",
         "bids": 0,
@@ -571,7 +571,7 @@
       },
       "listings": 7,
       "deal_count": 1,
-      "best_discount_pct": 35,
+      "best_discount_pct": 34,
       "best_url": "https://www.ebay.com/itm/198780685323?_skw=Delibird+Neo+Revelation+5%2F64+Holo+1st+Edition&hash=item2e48408c0b:g:01QAAeSwX~Nq7~Zi",
       "image": "https://i.ebayimg.com/images/g/01QAAeSwX~Nq7~Zi/s-l225.jpg",
       "ref_image": "https://images.pokemontcg.io/neo3/5.png",
@@ -586,10 +586,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 112.0
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 112.15
@@ -825,6 +821,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 123.5
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 123.22
         }
       ]
     },
@@ -833,21 +833,21 @@
       "name": "Octillery",
       "set": "Neo Revelation 34/64 \u00b7 1st Ed",
       "note": "Komiya",
-      "median_gbp": 10,
+      "median_gbp": 9,
       "cheapest_gbp": 5,
       "auction": null,
       "bin": {
-        "count": 24,
-        "median_gbp": 10,
+        "count": 25,
+        "median_gbp": 9,
         "cheapest_gbp": 5,
-        "url": "https://www.ebay.com/itm/406809638094?_skw=Octillery+Neo+Revelation+34+1st+Edition&hash=item5eb7be74ce:g:f2gAAeSwEZ1px9mB&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJ8WAx0HMRG8jhDbS0ChfZfh7fg1OX1dkATBAEebyviujU3p%2BNT6LGSfhsUNG6vJPV0yNIz7KuHauibSc%2BS1vhuEa%2B2KwZDCp%2BKFLEEofXITToie3vAb%2FEdVgWJm9m10chVhekrZ5Rq1gm7IP0FPPKbNFGeqc1nbReM00L5JwMXgfKWktshTtaQ9VF%2Bb0RTf%2BhnhM3nI3qbj8tWxm6FG2fGQXiwL85%2BL4%2Bly2GM2i6RJ9blK6KhuyLjgryT4Y0Rjswutv%2F6XBs9mmt6d%2F01jlstmJD7dKzkfoh286iiVSchuKd8TdK0V60I8nQBk4TKSHQ%3D",
+        "url": "https://www.ebay.com/itm/406809638094?_skw=Octillery+Neo+Revelation+34+1st+Edition&hash=item5eb7be74ce:g:f2gAAeSwEZ1px9mB&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJ8WAx0HMRG8jhDbS0ChfZfh7fg1OX1dkATBAEebyviujU3p%2BNT6LGSfhsUNG6vJPV0yNIz7KuHauibSc%2BS1vhuEa%2B2KwZDCp%2BKFLEEofXITToie3vAb%2FEdVgWJm9m10chFdXWlAHCHf5dRzO0%2FY4loQoNoRGL%2Fd27HCC6INn4RUT50y0YH7K1HY6IeGAedioq5msRHKBwB87WYxlT%2FPqqDI7jS1apGW2Cx%2BAdpFk1lxlBAoBhtkPpB8H0sqffhdYz4BXHyeS%2BwBnQBuIkq0vuVD%2FHiDbau36Ud7SmvOiAgBB1X4R9ffrp18cvdBJVOPBw%3D",
         "bids": 0,
         "ends": ""
       },
-      "listings": 24,
-      "deal_count": 5,
-      "best_discount_pct": 53,
-      "best_url": "https://www.ebay.com/itm/406809638094?_skw=Octillery+Neo+Revelation+34+1st+Edition&hash=item5eb7be74ce:g:f2gAAeSwEZ1px9mB&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJ8WAx0HMRG8jhDbS0ChfZfh7fg1OX1dkATBAEebyviujU3p%2BNT6LGSfhsUNG6vJPV0yNIz7KuHauibSc%2BS1vhuEa%2B2KwZDCp%2BKFLEEofXITToie3vAb%2FEdVgWJm9m10chVhekrZ5Rq1gm7IP0FPPKbNFGeqc1nbReM00L5JwMXgfKWktshTtaQ9VF%2Bb0RTf%2BhnhM3nI3qbj8tWxm6FG2fGQXiwL85%2BL4%2Bly2GM2i6RJ9blK6KhuyLjgryT4Y0Rjswutv%2F6XBs9mmt6d%2F01jlstmJD7dKzkfoh286iiVSchuKd8TdK0V60I8nQBk4TKSHQ%3D",
+      "listings": 25,
+      "deal_count": 3,
+      "best_discount_pct": 48,
+      "best_url": "https://www.ebay.com/itm/406809638094?_skw=Octillery+Neo+Revelation+34+1st+Edition&hash=item5eb7be74ce:g:f2gAAeSwEZ1px9mB&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJ8WAx0HMRG8jhDbS0ChfZfh7fg1OX1dkATBAEebyviujU3p%2BNT6LGSfhsUNG6vJPV0yNIz7KuHauibSc%2BS1vhuEa%2B2KwZDCp%2BKFLEEofXITToie3vAb%2FEdVgWJm9m10chFdXWlAHCHf5dRzO0%2FY4loQoNoRGL%2Fd27HCC6INn4RUT50y0YH7K1HY6IeGAedioq5msRHKBwB87WYxlT%2FPqqDI7jS1apGW2Cx%2BAdpFk1lxlBAoBhtkPpB8H0sqffhdYz4BXHyeS%2BwBnQBuIkq0vuVD%2FHiDbau36Ud7SmvOiAgBB1X4R9ffrp18cvdBJVOPBw%3D",
       "image": "https://i.ebayimg.com/images/g/f2gAAeSwEZ1px9mB/s-l225.jpg",
       "ref_image": "https://images.pokemontcg.io/neo3/34.png",
       "target_gbp": null,
@@ -861,10 +861,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 7.52
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 7.47
@@ -1100,6 +1096,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 10.17
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 9.38
         }
       ]
     },
@@ -1108,38 +1108,34 @@
       "name": "Light Slowbro",
       "set": "Neo Destiny 51/105 \u00b7 1st Ed",
       "note": "Komiya",
-      "median_gbp": 96,
-      "cheapest_gbp": 96,
+      "median_gbp": 93,
+      "cheapest_gbp": 90,
       "auction": null,
       "bin": {
-        "count": 1,
-        "median_gbp": 96,
-        "cheapest_gbp": 96,
-        "url": "https://www.ebay.com/itm/377750380117?_skw=Light+Slowbro+Neo+Destiny+51+1st+Edition&hash=item57f3ad5e55:g:2TAAAeSw-UFrKA9V",
+        "count": 2,
+        "median_gbp": 93,
+        "cheapest_gbp": 90,
+        "url": "https://www.ebay.com/itm/920290815853?_skw=Light+Slowbro+Neo+Destiny+51+1st+Edition&hash=itemd6459b6f6d:g:5igAAeSwo1drLe4X",
         "bids": 0,
         "ends": ""
       },
-      "listings": 1,
+      "listings": 2,
       "deal_count": 0,
       "best_discount_pct": 0,
-      "best_url": "https://www.ebay.com/itm/377750380117?_skw=Light+Slowbro+Neo+Destiny+51+1st+Edition&hash=item57f3ad5e55:g:2TAAAeSw-UFrKA9V",
-      "image": "https://i.ebayimg.com/images/g/2TAAAeSw-UFrKA9V/s-l225.jpg",
+      "best_url": "https://www.ebay.com/itm/920290815853?_skw=Light+Slowbro+Neo+Destiny+51+1st+Edition&hash=itemd6459b6f6d:g:5igAAeSwo1drLe4X",
+      "image": "https://i.ebayimg.com/images/g/5igAAeSwo1drLe4X/s-l225.jpg",
       "ref_image": "https://images.pokemontcg.io/neo4/51.png",
       "target_gbp": null,
       "cost": {
-        "card_gbp": 96,
+        "card_gbp": 90,
         "ship_gbp": 0,
         "tax_uk_gbp": 0,
-        "tax_sg_gbp": 9,
-        "total_uk_gbp": 96,
-        "total_sg_gbp": 105,
+        "tax_sg_gbp": 8,
+        "total_uk_gbp": 90,
+        "total_sg_gbp": 98,
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-08-24",
-          "median_gbp": 54.96
-        },
         {
           "date": "2026-08-25",
           "median_gbp": 69.95
@@ -1375,6 +1371,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 96.44
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 93.09
         }
       ]
     },
@@ -1411,10 +1411,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 12.81
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 12.83
@@ -1650,6 +1646,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 17.64
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 17.6
         }
       ]
     },
@@ -1686,10 +1686,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 9.73
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 9.73
@@ -1925,6 +1921,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 11.37
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 11.34
         }
       ]
     },
@@ -1933,12 +1933,12 @@
       "name": "Light Machamp",
       "set": "Neo Destiny 25/105 \u00b7 1st Ed",
       "note": "illus. Miki Tanaka",
-      "median_gbp": 121,
+      "median_gbp": 120,
       "cheapest_gbp": 87,
       "auction": null,
       "bin": {
         "count": 2,
-        "median_gbp": 121,
+        "median_gbp": 120,
         "cheapest_gbp": 87,
         "url": "https://www.ebay.co.uk/itm/940187868569?_skw=Light+Machamp+Neo+Destiny+25+1st+Edition&hash=itemdae7905d99:g:8sEAAeSw7b5rKt3S",
         "bids": 0,
@@ -1946,7 +1946,7 @@
       },
       "listings": 2,
       "deal_count": 1,
-      "best_discount_pct": 28,
+      "best_discount_pct": 27,
       "best_url": "https://www.ebay.co.uk/itm/940187868569?_skw=Light+Machamp+Neo+Destiny+25+1st+Edition&hash=itemdae7905d99:g:8sEAAeSw7b5rKt3S",
       "image": "https://i.ebayimg.com/images/g/8sEAAeSw7b5rKt3S/s-l225.jpg",
       "ref_image": "https://images.pokemontcg.io/neo4/25.png",
@@ -1961,10 +1961,6 @@
         "source": "GB"
       },
       "history": [
-        {
-          "date": "2026-10-03",
-          "median_gbp": 39.99
-        },
         {
           "date": "2026-10-04",
           "median_gbp": 39.99
@@ -2200,6 +2196,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 120.56
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 120.38
         }
       ]
     },
@@ -2210,36 +2210,39 @@
       "note": "Komiya, promo",
       "median_gbp": 16,
       "cheapest_gbp": 8,
-      "auction": null,
+      "auction": {
+        "count": 1,
+        "median_gbp": 8,
+        "cheapest_gbp": 8,
+        "url": "https://www.ebay.co.uk/itm/327521519670?_skw=Smeargle+Black+Star+Promo+32&hash=item4c41cdc836:g:L3kAAeSwjHRrIaTT",
+        "bids": 0,
+        "ends": "2026-12-29T20:37:46.000Z"
+      },
       "bin": {
-        "count": 46,
+        "count": 42,
         "median_gbp": 16,
         "cheapest_gbp": 8,
         "url": "https://www.ebay.com/itm/168060610386?_skw=Smeargle+Black+Star+Promo+32&hash=item2721316752:g:raQAAeSwp7lpXExJ",
         "bids": 0,
         "ends": ""
       },
-      "listings": 46,
+      "listings": 43,
       "deal_count": 5,
       "best_discount_pct": 52,
-      "best_url": "https://www.ebay.com/itm/168060610386?_skw=Smeargle+Black+Star+Promo+32&hash=item2721316752:g:raQAAeSwp7lpXExJ",
-      "image": "https://i.ebayimg.com/images/g/raQAAeSwp7lpXExJ/s-l225.jpg",
+      "best_url": "https://www.ebay.co.uk/itm/327521519670?_skw=Smeargle+Black+Star+Promo+32&hash=item4c41cdc836:g:L3kAAeSwjHRrIaTT",
+      "image": "https://i.ebayimg.com/images/g/L3kAAeSwjHRrIaTT/s-l225.jpg",
       "ref_image": "https://images.pokemontcg.io/basep/32.png",
       "target_gbp": null,
       "cost": {
         "card_gbp": 8,
-        "ship_gbp": 5,
+        "ship_gbp": 14,
         "tax_uk_gbp": 0,
-        "tax_sg_gbp": 1,
-        "total_uk_gbp": 13,
-        "total_sg_gbp": 14,
+        "tax_sg_gbp": 2,
+        "total_uk_gbp": 21,
+        "total_sg_gbp": 23,
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 14.96
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 14.95
@@ -2475,6 +2478,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 15.68
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 15.65
         }
       ]
     },
@@ -2483,12 +2490,12 @@
       "name": "Cubone",
       "set": "Expedition 103/165 \u00b7 Rev Holo",
       "note": "Komiya",
-      "median_gbp": 247,
+      "median_gbp": 246,
       "cheapest_gbp": 102,
       "auction": null,
       "bin": {
         "count": 2,
-        "median_gbp": 247,
+        "median_gbp": 246,
         "cheapest_gbp": 102,
         "url": "https://www.ebay.com/itm/800893259835?_skw=Cubone+Expedition+103+reverse+holo&hash=itemba78f5503b:g:QccAAeSwn5pq8LBr",
         "bids": 0,
@@ -2511,10 +2518,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 454.3
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 454.63
@@ -2750,6 +2753,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 247.0
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 246.43
         }
       ]
     },
@@ -2786,10 +2793,6 @@
         "source": "GB"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 166.65
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 166.67
@@ -3025,6 +3028,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 85.0
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 85.0
         }
       ]
     },
@@ -3034,12 +3041,12 @@
       "set": "Aquapolis 81/147 \u00b7 Rev Holo",
       "note": "Komiya",
       "median_gbp": 145,
-      "cheapest_gbp": 124,
+      "cheapest_gbp": 123,
       "auction": null,
       "bin": {
         "count": 6,
         "median_gbp": 145,
-        "cheapest_gbp": 124,
+        "cheapest_gbp": 123,
         "url": "https://www.ebay.com/itm/257867614791?_skw=Hitmonchan+Aquapolis+81+reverse+holo&hash=item3c0a1b8a47:g:29YAAeSwRzBrBEKe",
         "bids": 0,
         "ends": ""
@@ -3052,19 +3059,15 @@
       "ref_image": "https://images.pokemontcg.io/ecard2/81.png",
       "target_gbp": null,
       "cost": {
-        "card_gbp": 124,
+        "card_gbp": 123,
         "ship_gbp": 5,
         "tax_uk_gbp": 0,
         "tax_sg_gbp": 12,
         "total_uk_gbp": 128,
-        "total_sg_gbp": 140,
+        "total_sg_gbp": 139,
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 197.86
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 179.44
@@ -3300,6 +3303,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 145.07
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 144.73
         }
       ]
     },
@@ -3336,10 +3343,6 @@
         "source": "DE"
       },
       "history": [
-        {
-          "date": "2026-09-11",
-          "median_gbp": 61.08
-        },
         {
           "date": "2026-09-12",
           "median_gbp": 61.07
@@ -3575,6 +3578,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 107.99
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 108.02
         }
       ]
     },
@@ -3611,10 +3618,6 @@
         "source": "GB"
       },
       "history": [
-        {
-          "date": "2026-10-22",
-          "median_gbp": 120.35
-        },
         {
           "date": "2026-10-23",
           "median_gbp": 120.49
@@ -3850,6 +3853,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 56.95
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 56.9
         }
       ]
     },
@@ -3886,10 +3893,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-06",
-          "median_gbp": 173.98
-        },
         {
           "date": "2026-10-07",
           "median_gbp": 173.41
@@ -4125,6 +4128,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 133.31
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 133.0
         }
       ]
     },
@@ -4161,10 +4168,6 @@
         "source": "GB"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 24.05
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 29.91
@@ -4400,6 +4403,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 34.38
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 34.38
         }
       ]
     },
@@ -4436,10 +4443,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 75.84
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 112.15
@@ -4675,6 +4678,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 98.01
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 97.78
         }
       ]
     },
@@ -4684,12 +4691,12 @@
       "set": "EX Team Rocket Returns 79/109 \u00b7 Rev Holo",
       "note": "Komiya",
       "median_gbp": 98,
-      "cheapest_gbp": 71,
+      "cheapest_gbp": 70,
       "auction": null,
       "bin": {
         "count": 4,
         "median_gbp": 98,
-        "cheapest_gbp": 71,
+        "cheapest_gbp": 70,
         "url": "https://www.ebay.com/itm/257697166911?_skw=Swinub+Team+Rocket+Returns+79+reverse+holo&hash=item3bfff2b63f:g:xOkAAeSwKVhqinsl",
         "bids": 0,
         "ends": ""
@@ -4702,19 +4709,15 @@
       "ref_image": "https://images.pokemontcg.io/ex7/79.png",
       "target_gbp": null,
       "cost": {
-        "card_gbp": 71,
+        "card_gbp": 70,
         "ship_gbp": 0,
         "tax_uk_gbp": 0,
         "tax_sg_gbp": 6,
-        "total_uk_gbp": 71,
+        "total_uk_gbp": 70,
         "total_sg_gbp": 77,
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 115.29
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 70.15
@@ -4950,6 +4953,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 98.16
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 98.03
         }
       ]
     },
@@ -4958,38 +4965,34 @@
       "name": "Wingull",
       "set": "EX Deoxys 81/107 \u00b7 Rev Holo",
       "note": "Komiya",
-      "median_gbp": 48,
-      "cheapest_gbp": 29,
+      "median_gbp": 49,
+      "cheapest_gbp": 32,
       "auction": null,
       "bin": {
         "count": 2,
-        "median_gbp": 48,
-        "cheapest_gbp": 29,
-        "url": "https://www.ebay.com/itm/880228056897?_skw=Wingull+EX+Deoxys+81+reverse+holo&hash=itemccf1ae3f41:g:58UAAeSwcBxrKqAD&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiK56MB0XK0LZxx9aLv2PsQbVSYtTdh6Sw68WjtGBZyoM%2BFTkjMz1ZtOEt2C2uUDAPvQXE3whk7vSh1008y8r2UEMDAsxnVPANU%2B7YusBh3Q9Y3nDOdgbGvAPcxv8u%2B42dJSRwPajqz78VNrBwzCf%2F7z4T%2BaK1TEbBHr8J74eMc2Nv3mVLD3r8QO0bY57whwr1wsRMiN%2B3S%2B576aA18wR5B0SdJUxsQRoRtyJuqg7cOjTBNFxOqxbCoMeJDBS%2FYSA7KEW4TxkHqn%2Fd8%2FljEmQtiakZtjCUKQqXh40qC7%2FCFw%2BbEsUm9p8WRXgxs6OE18Tlc%3D",
+        "median_gbp": 49,
+        "cheapest_gbp": 32,
+        "url": "https://www.ebay.com/itm/880228056897?_skw=Wingull+EX+Deoxys+81+reverse+holo&hash=itemccf1ae3f41:g:58UAAeSwcBxrKqAD&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiK56MB0XK0LZxx9aLv2PsQbVSYtTdh6Sw68WjtGBZyoM%2BFTkjMz1ZtOEt2C2uUDAPvQXE3whk7vSh1008y8r2UEMDAsxnVPANU%2B7YusBh3Q9Y3nDOdgbGvAPcxv8u%2B42dLCtPmiW%2FSOHI32fUddyeuLI5XlemsXgI5Nqg9VwGkmjW1dTQ2xCA5cP1vNn2Zbag6fX8vXFbsVbfmj3dp%2Fcjj9vnPd%2F02%2FIYkkKCDItKNXDnygzJupdrwO7SxMrTuqsrEPD2EvT4XeSoF8mjiWmwnRjkD0n9PxR4gYFsO5m7Fk4LuA964h3ZdG0gPDhMmOi%2Fk%3D",
         "bids": 0,
         "ends": ""
       },
       "listings": 2,
       "deal_count": 1,
-      "best_discount_pct": 39,
-      "best_url": "https://www.ebay.com/itm/880228056897?_skw=Wingull+EX+Deoxys+81+reverse+holo&hash=itemccf1ae3f41:g:58UAAeSwcBxrKqAD&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiK56MB0XK0LZxx9aLv2PsQbVSYtTdh6Sw68WjtGBZyoM%2BFTkjMz1ZtOEt2C2uUDAPvQXE3whk7vSh1008y8r2UEMDAsxnVPANU%2B7YusBh3Q9Y3nDOdgbGvAPcxv8u%2B42dJSRwPajqz78VNrBwzCf%2F7z4T%2BaK1TEbBHr8J74eMc2Nv3mVLD3r8QO0bY57whwr1wsRMiN%2B3S%2B576aA18wR5B0SdJUxsQRoRtyJuqg7cOjTBNFxOqxbCoMeJDBS%2FYSA7KEW4TxkHqn%2Fd8%2FljEmQtiakZtjCUKQqXh40qC7%2FCFw%2BbEsUm9p8WRXgxs6OE18Tlc%3D",
+      "best_discount_pct": 35,
+      "best_url": "https://www.ebay.com/itm/880228056897?_skw=Wingull+EX+Deoxys+81+reverse+holo&hash=itemccf1ae3f41:g:58UAAeSwcBxrKqAD&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiK56MB0XK0LZxx9aLv2PsQbVSYtTdh6Sw68WjtGBZyoM%2BFTkjMz1ZtOEt2C2uUDAPvQXE3whk7vSh1008y8r2UEMDAsxnVPANU%2B7YusBh3Q9Y3nDOdgbGvAPcxv8u%2B42dLCtPmiW%2FSOHI32fUddyeuLI5XlemsXgI5Nqg9VwGkmjW1dTQ2xCA5cP1vNn2Zbag6fX8vXFbsVbfmj3dp%2Fcjj9vnPd%2F02%2FIYkkKCDItKNXDnygzJupdrwO7SxMrTuqsrEPD2EvT4XeSoF8mjiWmwnRjkD0n9PxR4gYFsO5m7Fk4LuA964h3ZdG0gPDhMmOi%2Fk%3D",
       "image": "https://i.ebayimg.com/images/g/58UAAeSwcBxrKqAD/s-l225.jpg",
       "ref_image": "https://images.pokemontcg.io/ex8/81.png",
       "target_gbp": null,
       "cost": {
-        "card_gbp": 29,
+        "card_gbp": 32,
         "ship_gbp": 0,
         "tax_uk_gbp": 0,
         "tax_sg_gbp": 3,
-        "total_uk_gbp": 29,
-        "total_sg_gbp": 32,
+        "total_uk_gbp": 32,
+        "total_sg_gbp": 35,
         "source": "DE"
       },
       "history": [
-        {
-          "date": "2026-10-08",
-          "median_gbp": 20.62
-        },
         {
           "date": "2026-10-09",
           "median_gbp": 14.54
@@ -5225,6 +5228,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 47.97
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 49.15
         }
       ]
     },
@@ -5261,10 +5268,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 403.54
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 403.65
@@ -5500,6 +5503,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 103.76
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 103.6
         }
       ]
     },
@@ -5543,10 +5550,6 @@
         "source": "GB"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 74.67
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 74.77
@@ -5782,6 +5785,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 122.76
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 122.56
         }
       ]
     },
@@ -5818,10 +5825,6 @@
         "source": "GB"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 146.55
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 146.58
@@ -6057,6 +6060,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 82.34
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 82.15
         }
       ]
     },
@@ -6066,37 +6073,33 @@
       "set": "EX Delta Species 67/113 \u00b7 Rev Holo",
       "note": "Komiya",
       "median_gbp": 120,
-      "cheapest_gbp": 70,
+      "cheapest_gbp": 74,
       "auction": null,
       "bin": {
         "count": 7,
         "median_gbp": 120,
-        "cheapest_gbp": 70,
-        "url": "https://www.ebay.com/itm/920289061138?_skw=Drowzee+Delta+Species+67+reverse+holo&hash=itemd64580a912:g:SlYAAeSwsr5rLSW7",
+        "cheapest_gbp": 74,
+        "url": "https://www.ebay.co.uk/itm/920289061138?_skw=Drowzee+Delta+Species+67+reverse+holo&hash=itemd64580a912:g:SlYAAeSwsr5rLSW7",
         "bids": 0,
         "ends": ""
       },
       "listings": 7,
       "deal_count": 3,
-      "best_discount_pct": 42,
-      "best_url": "https://www.ebay.com/itm/920289061138?_skw=Drowzee+Delta+Species+67+reverse+holo&hash=itemd64580a912:g:SlYAAeSwsr5rLSW7",
+      "best_discount_pct": 39,
+      "best_url": "https://www.ebay.co.uk/itm/920289061138?_skw=Drowzee+Delta+Species+67+reverse+holo&hash=itemd64580a912:g:SlYAAeSwsr5rLSW7",
       "image": "https://i.ebayimg.com/images/g/SlYAAeSwsr5rLSW7/s-l225.jpg",
       "ref_image": "https://images.pokemontcg.io/ex11/67.png",
       "target_gbp": null,
       "cost": {
-        "card_gbp": 70,
-        "ship_gbp": 0,
+        "card_gbp": 74,
+        "ship_gbp": 3,
         "tax_uk_gbp": 0,
-        "tax_sg_gbp": 6,
-        "total_uk_gbp": 70,
-        "total_sg_gbp": 76,
+        "tax_sg_gbp": 7,
+        "total_uk_gbp": 76,
+        "total_sg_gbp": 83,
         "source": "GB"
       },
       "history": [
-        {
-          "date": "2026-10-09",
-          "median_gbp": 84.99
-        },
         {
           "date": "2026-10-10",
           "median_gbp": 84.99
@@ -6332,6 +6335,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 120.0
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 120.0
         }
       ]
     },
@@ -6368,10 +6375,6 @@
         "source": "DE"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 24.18
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 24.23
@@ -6607,6 +6610,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 77.25
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 77.18
         }
       ]
     },
@@ -6619,15 +6626,15 @@
       "cheapest_gbp": 1,
       "auction": null,
       "bin": {
-        "count": 42,
+        "count": 43,
         "median_gbp": 3,
         "cheapest_gbp": 1,
         "url": "https://www.ebay.com/itm/336128503592?_skw=Exeggcute+Roaring+Skies+1+reverse+holo&hash=item4e42d1ef28:g:mq8AAeSwOthooIq~",
         "bids": 0,
         "ends": ""
       },
-      "listings": 42,
-      "deal_count": 14,
+      "listings": 43,
+      "deal_count": 15,
       "best_discount_pct": 70,
       "best_url": "https://www.ebay.com/itm/336128503592?_skw=Exeggcute+Roaring+Skies+1+reverse+holo&hash=item4e42d1ef28:g:mq8AAeSwOthooIq~",
       "image": "https://i.ebayimg.com/images/g/mq8AAeSwOthooIq~/s-l225.jpg",
@@ -6643,10 +6650,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 2.98
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 2.98
@@ -6882,6 +6885,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 2.61
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 2.6
         }
       ]
     },
@@ -6894,14 +6901,14 @@
       "cheapest_gbp": 6,
       "auction": null,
       "bin": {
-        "count": 59,
+        "count": 61,
         "median_gbp": 9,
         "cheapest_gbp": 6,
         "url": "https://www.ebay.com/itm/960072815653?_skw=Gulpin+Generations+Radiant+Collection+RC12&hash=itemdf88cc9425:g:kpgAAeSwcP1q0YpT",
         "bids": 0,
         "ends": ""
       },
-      "listings": 59,
+      "listings": 61,
       "deal_count": 6,
       "best_discount_pct": 30,
       "best_url": "https://www.ebay.com/itm/960072815653?_skw=Gulpin+Generations+Radiant+Collection+RC12&hash=itemdf88cc9425:g:kpgAAeSwcP1q0YpT",
@@ -6918,10 +6925,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 7.59
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 7.48
@@ -7157,6 +7160,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 8.63
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 8.59
         }
       ]
     },
@@ -7165,20 +7172,20 @@
       "name": "Clefairy",
       "set": "BREAKpoint 81/122 \u00b7 Rev Holo",
       "note": "Komiya",
-      "median_gbp": 17,
+      "median_gbp": 18,
       "cheapest_gbp": 12,
       "auction": null,
       "bin": {
-        "count": 45,
-        "median_gbp": 17,
+        "count": 46,
+        "median_gbp": 18,
         "cheapest_gbp": 12,
         "url": "https://www.ebay.com/itm/287801795205?_skw=Clefairy+BREAKpoint+81+reverse+holo&hash=item430252e285:g:f3cAAeSwV1drIrIi",
         "bids": 0,
         "ends": ""
       },
-      "listings": 45,
+      "listings": 46,
       "deal_count": 2,
-      "best_discount_pct": 31,
+      "best_discount_pct": 35,
       "best_url": "https://www.ebay.com/itm/287801795205?_skw=Clefairy+BREAKpoint+81+reverse+holo&hash=item430252e285:g:f3cAAeSwV1drIrIi",
       "image": "https://i.ebayimg.com/images/g/f3cAAeSwV1drIrIi/s-l225.jpg",
       "ref_image": "https://images.pokemontcg.io/xy9/81.png",
@@ -7193,10 +7200,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 17.63
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 16.08
@@ -7432,6 +7435,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 17.25
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 17.6
         }
       ]
     },
@@ -7444,15 +7451,15 @@
       "cheapest_gbp": 5,
       "auction": null,
       "bin": {
-        "count": 24,
+        "count": 22,
         "median_gbp": 34,
         "cheapest_gbp": 5,
         "url": "https://www.ebay.com/itm/363678083203?_skw=Hypno+BREAKpoint+51+reverse+holo&hash=item54ace72883:g:i7IAAOSw50Jh03~g",
         "bids": 0,
         "ends": ""
       },
-      "listings": 24,
-      "deal_count": 6,
+      "listings": 22,
+      "deal_count": 5,
       "best_discount_pct": 84,
       "best_url": "https://www.ebay.com/itm/363678083203?_skw=Hypno+BREAKpoint+51+reverse+holo&hash=item54ace72883:g:i7IAAOSw50Jh03~g",
       "image": "https://i.ebayimg.com/images/g/i7IAAOSw50Jh03~g/s-l225.jpg",
@@ -7468,10 +7475,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 43.36
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 44.85
@@ -7707,6 +7710,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 34.49
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 34.41
         }
       ]
     },
@@ -7719,15 +7726,15 @@
       "cheapest_gbp": 1,
       "auction": null,
       "bin": {
-        "count": 57,
+        "count": 56,
         "median_gbp": 2,
         "cheapest_gbp": 1,
         "url": "https://www.ebay.com/itm/358375742923?_skw=Nosepass+Guardians+Rising+69+reverse+holo&hash=item5370dbddcb:g:~jcAAeSwjAVpxKjk",
         "bids": 0,
         "ends": ""
       },
-      "listings": 57,
-      "deal_count": 9,
+      "listings": 56,
+      "deal_count": 8,
       "best_discount_pct": 61,
       "best_url": "https://www.ebay.com/itm/358375742923?_skw=Nosepass+Guardians+Rising+69+reverse+holo&hash=item5370dbddcb:g:~jcAAeSwjAVpxKjk",
       "image": "https://i.ebayimg.com/images/g/~jcAAeSwjAVpxKjk/s-l225.jpg",
@@ -7743,10 +7750,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 1.86
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 1.86
@@ -7982,6 +7985,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 1.65
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 1.83
         }
       ]
     },
@@ -7994,15 +8001,15 @@
       "cheapest_gbp": 5,
       "auction": null,
       "bin": {
-        "count": 38,
+        "count": 39,
         "median_gbp": 10,
         "cheapest_gbp": 5,
         "url": "https://www.ebay.com/itm/960177045753?_skw=Plusle+Shining+Legends+33+reverse+holo&hash=itemdf8f0300f9:g:uWAAAeSwQuhq8pjy",
         "bids": 0,
         "ends": ""
       },
-      "listings": 38,
-      "deal_count": 3,
+      "listings": 39,
+      "deal_count": 4,
       "best_discount_pct": 45,
       "best_url": "https://www.ebay.com/itm/960177045753?_skw=Plusle+Shining+Legends+33+reverse+holo&hash=itemdf8f0300f9:g:uWAAAeSwQuhq8pjy",
       "image": "https://i.ebayimg.com/images/g/uWAAAeSwQuhq8pjy/s-l225.jpg",
@@ -8018,10 +8025,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 8.95
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 9.08
@@ -8257,6 +8260,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 9.69
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 9.72
         }
       ]
     },
@@ -8293,10 +8300,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 5.91
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 3.73
@@ -8532,6 +8535,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 8.18
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 8.18
         }
       ]
     },
@@ -8544,15 +8551,15 @@
       "cheapest_gbp": 5,
       "auction": null,
       "bin": {
-        "count": 21,
+        "count": 22,
         "median_gbp": 9,
         "cheapest_gbp": 5,
         "url": "https://www.ebay.co.uk/itm/860058802182?_skw=Wailmer+Cosmic+Eclipse+45+reverse+holo&hash=itemc83f7fd806:g:6PsAAeSwF8Vq1Qz~",
         "bids": 0,
         "ends": ""
       },
-      "listings": 21,
-      "deal_count": 3,
+      "listings": 22,
+      "deal_count": 2,
       "best_discount_pct": 45,
       "best_url": "https://www.ebay.co.uk/itm/860058802182?_skw=Wailmer+Cosmic+Eclipse+45+reverse+holo&hash=itemc83f7fd806:g:6PsAAeSwF8Vq1Qz~",
       "image": "https://i.ebayimg.com/images/g/6PsAAeSwF8Vq1Qz~/s-l225.jpg",
@@ -8568,10 +8575,6 @@
         "source": "GB"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 8.96
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 8.4
@@ -8807,6 +8810,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 9.4
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 9.38
         }
       ]
     },
@@ -8843,10 +8850,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 1.85
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 1.86
@@ -9082,6 +9085,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 1.57
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 1.58
         }
       ]
     },
@@ -9118,10 +9125,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 1.49
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 1.49
@@ -9357,6 +9360,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 1.56
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 1.56
         }
       ]
     },
@@ -9365,21 +9372,21 @@
       "name": "Snorlax",
       "set": "JP Vending series \u00b7 glossy",
       "note": "JP vending",
-      "median_gbp": 235,
+      "median_gbp": 229,
       "cheapest_gbp": 9,
       "auction": null,
       "bin": {
-        "count": 57,
-        "median_gbp": 235,
+        "count": 50,
+        "median_gbp": 229,
         "cheapest_gbp": 9,
-        "url": "https://www.ebay.com/itm/366661173071?_skw=Snorlax+Japanese+vending+glossy+Pokemon&hash=item555eb57f4f:g:16IAAeSwkzpqox7F&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiIsn5SXuWr5FNLdydezXhoY8A0QRDo4FhXWrkOlLEZg0HaR1f5JHM%2BHGKaNCEn4qrZcmL5F8DxNOdhwmF3eYf8iuNQqxMHUEy439ZvwHvKLTb2hT6d4Uh4omgU8r4RhOxjZr7jQ9MkD4iE0dZoV0ZUxHZqu%2Fr4qcfGclVUpKFhPhAuwW0xKBnlM18kh7153NkHLVqohE9C%2FKuXq%2B6tNr9mQQa9Ltuu7Q4tF3Y8Wi1m4ExE04ZIrRrnM5wEOJUagnKAHjOddBRbT3%2BaE45Egd%2Bo9n2kOaJVdYimnn%2BLcR0bFLi%2FJ6MmKzxK8SjILI9UhrU%2FFYX80U3lWc2C%2F1CA791R4",
+        "url": "https://www.ebay.com/itm/366661173071?_skw=Snorlax+Japanese+vending+glossy+Pokemon&hash=item555eb57f4f:g:16IAAeSwkzpqox7F&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiIsn5SXuWr5FNLdydezXhoY8A0QRDo4FhXWrkOlLEZg0HaR1f5JHM%2BHGKaNCEn4qrZcmL5F8DxNOdhwmF3eYf8iuNQqxMHUEy439ZvwHvKLTb2hT6d4Uh4omgU8r4RhOxiQ8nFpemZAYi5NywdMJDoL0QiHEecbNxnfnkPOrODhwj%2B%2FBmkLRxZIZ3kX2HPBAyZCL4WdIKGMh99CX3orqFLDowtYgJ7nLdK6sQVI4TMTmgDgKz0OxIN8mRAWJ9KtWAwig3jlhKlq7eaMJVITL2Q%2Fd6so4Pjw2oZMtMLSK1vFF7gCheqjZKdT2tz%2FCPCcCZdJ6Xetaa74ACS547X0Cs4J",
         "bids": 0,
         "ends": ""
       },
-      "listings": 57,
-      "deal_count": 5,
+      "listings": 50,
+      "deal_count": 2,
       "best_discount_pct": 96,
-      "best_url": "https://www.ebay.com/itm/366661173071?_skw=Snorlax+Japanese+vending+glossy+Pokemon&hash=item555eb57f4f:g:16IAAeSwkzpqox7F&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiIsn5SXuWr5FNLdydezXhoY8A0QRDo4FhXWrkOlLEZg0HaR1f5JHM%2BHGKaNCEn4qrZcmL5F8DxNOdhwmF3eYf8iuNQqxMHUEy439ZvwHvKLTb2hT6d4Uh4omgU8r4RhOxjZr7jQ9MkD4iE0dZoV0ZUxHZqu%2Fr4qcfGclVUpKFhPhAuwW0xKBnlM18kh7153NkHLVqohE9C%2FKuXq%2B6tNr9mQQa9Ltuu7Q4tF3Y8Wi1m4ExE04ZIrRrnM5wEOJUagnKAHjOddBRbT3%2BaE45Egd%2Bo9n2kOaJVdYimnn%2BLcR0bFLi%2FJ6MmKzxK8SjILI9UhrU%2FFYX80U3lWc2C%2F1CA791R4",
+      "best_url": "https://www.ebay.com/itm/366661173071?_skw=Snorlax+Japanese+vending+glossy+Pokemon&hash=item555eb57f4f:g:16IAAeSwkzpqox7F&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiIsn5SXuWr5FNLdydezXhoY8A0QRDo4FhXWrkOlLEZg0HaR1f5JHM%2BHGKaNCEn4qrZcmL5F8DxNOdhwmF3eYf8iuNQqxMHUEy439ZvwHvKLTb2hT6d4Uh4omgU8r4RhOxiQ8nFpemZAYi5NywdMJDoL0QiHEecbNxnfnkPOrODhwj%2B%2FBmkLRxZIZ3kX2HPBAyZCL4WdIKGMh99CX3orqFLDowtYgJ7nLdK6sQVI4TMTmgDgKz0OxIN8mRAWJ9KtWAwig3jlhKlq7eaMJVITL2Q%2Fd6so4Pjw2oZMtMLSK1vFF7gCheqjZKdT2tz%2FCPCcCZdJ6Xetaa74ACS547X0Cs4J",
       "image": "https://i.ebayimg.com/images/g/16IAAeSwkzpqox7F/s-l225.jpg",
       "ref_image": "",
       "target_gbp": null,
@@ -9393,10 +9400,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 243.96
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 246.73
@@ -9632,6 +9635,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 235.24
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 228.6
         }
       ]
     },
@@ -9640,38 +9647,34 @@
       "name": "Growlithe",
       "set": "JP Vending S3 \u00b7 glossy",
       "note": "JP vending, no EN",
-      "median_gbp": 78,
-      "cheapest_gbp": 64,
+      "median_gbp": 79,
+      "cheapest_gbp": 68,
       "auction": null,
       "bin": {
-        "count": 34,
-        "median_gbp": 78,
-        "cheapest_gbp": 64,
-        "url": "https://www.ebay.com/itm/860131479590?_skw=Growlithe+Japanese+vending+glossy+Pokemon&hash=itemc843d4d026:g:4i8AAeSw21hq80pv",
+        "count": 31,
+        "median_gbp": 79,
+        "cheapest_gbp": 68,
+        "url": "https://www.ebay.co.uk/itm/860131788233?_skw=Growlithe+Japanese+vending+glossy+Pokemon&hash=itemc843d985c9:g:4i8AAeSw21hq80pv",
         "bids": 0,
         "ends": ""
       },
-      "listings": 34,
+      "listings": 31,
       "deal_count": 0,
       "best_discount_pct": 0,
-      "best_url": "https://www.ebay.com/itm/860131479590?_skw=Growlithe+Japanese+vending+glossy+Pokemon&hash=itemc843d4d026:g:4i8AAeSw21hq80pv",
+      "best_url": "https://www.ebay.co.uk/itm/860131788233?_skw=Growlithe+Japanese+vending+glossy+Pokemon&hash=itemc843d985c9:g:4i8AAeSw21hq80pv",
       "image": "https://i.ebayimg.com/images/g/4i8AAeSw21hq80pv/s-l225.jpg",
       "ref_image": "",
       "target_gbp": null,
       "cost": {
-        "card_gbp": 64,
-        "ship_gbp": 6,
+        "card_gbp": 68,
+        "ship_gbp": 7,
         "tax_uk_gbp": 0,
-        "tax_sg_gbp": 6,
-        "total_uk_gbp": 71,
-        "total_sg_gbp": 77,
+        "tax_sg_gbp": 7,
+        "total_uk_gbp": 75,
+        "total_sg_gbp": 82,
         "source": "JP"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 88.22
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 89.53
@@ -9907,6 +9910,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 78.02
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 79.15
         }
       ]
     },
@@ -9926,17 +9933,17 @@
         "ends": "2026-12-28T13:04:49.000Z"
       },
       "bin": {
-        "count": 50,
-        "median_gbp": 33,
+        "count": 49,
+        "median_gbp": 32,
         "cheapest_gbp": 4,
-        "url": "https://www.ebay.com/itm/366661345643?_skw=Weedle+Japanese+vending+glossy+Pokemon&hash=item555eb8216b:g:e10AAeSwOMJqoz8F&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKr3SM5jfAsyH9BDp2Mgkd9xOmBZzoIm4qkFI2V8TmGIAalSoH8V8vkdPWtGDhNeJZX%2Faai3uK930D6ZqP0qXmVAI5Za4Czz8nwtutxyxOq1SguyYThtaAVFaYmF5bSrGm6k%2FFSQS6OFQN%2B8UC4tLFeozw8xoGGFs4LmFju%2FnJ44jZi5KHtjdd9HLCEi5xJ0h8bL7b%2FOzfBIek5WPaCcfalN8K5ZEyqsKAk7L7JQQIP8qMzcEy8bES36MfLzHwNpB5wHQqlFqy3V4z5%2FcsY%2FVZYxyfEmNTgDTIPeFypoxzTBjnos0ftkeOf3D0H5Q8gF%2BU%3D",
+        "url": "https://www.ebay.com/itm/366661345643?_skw=Weedle+Japanese+vending+glossy+Pokemon&hash=item555eb8216b:g:e10AAeSwOMJqoz8F&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKr3SM5jfAsyH9BDp2Mgkd9xOmBZzoIm4qkFI2V8TmGIAalSoH8V8vkdPWtGDhNeJZX%2Faai3uK930D6ZqP0qXmVAI5Za4Czz8nwtutxyxOq1SguyYThtaAVFaYmF5bSrGmjsv%2FEXchd8A9KgGfAh7PiZMV2dXAncJZW5IX3JFIjPZPB2jbOfJbeuXJ0PjL3jOdU35Fh%2BlNFjtIAOWXkLTU1vOeNAGHiG37P%2BMi6QrrVggN1miUo8BVNQQnCftSa5BhP3poYc4oq3FuR6%2B24gp3i%2FKvj4poaRhxnWfyqbdfthLkCQLVCB%2FyTDa90qpzwqu4%3D",
         "bids": 0,
         "ends": ""
       },
-      "listings": 52,
+      "listings": 51,
       "deal_count": 2,
       "best_discount_pct": 88,
-      "best_url": "https://www.ebay.com/itm/366661345643?_skw=Weedle+Japanese+vending+glossy+Pokemon&hash=item555eb8216b:g:e10AAeSwOMJqoz8F&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKr3SM5jfAsyH9BDp2Mgkd9xOmBZzoIm4qkFI2V8TmGIAalSoH8V8vkdPWtGDhNeJZX%2Faai3uK930D6ZqP0qXmVAI5Za4Czz8nwtutxyxOq1SguyYThtaAVFaYmF5bSrGm6k%2FFSQS6OFQN%2B8UC4tLFeozw8xoGGFs4LmFju%2FnJ44jZi5KHtjdd9HLCEi5xJ0h8bL7b%2FOzfBIek5WPaCcfalN8K5ZEyqsKAk7L7JQQIP8qMzcEy8bES36MfLzHwNpB5wHQqlFqy3V4z5%2FcsY%2FVZYxyfEmNTgDTIPeFypoxzTBjnos0ftkeOf3D0H5Q8gF%2BU%3D",
+      "best_url": "https://www.ebay.com/itm/366661345643?_skw=Weedle+Japanese+vending+glossy+Pokemon&hash=item555eb8216b:g:e10AAeSwOMJqoz8F&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKr3SM5jfAsyH9BDp2Mgkd9xOmBZzoIm4qkFI2V8TmGIAalSoH8V8vkdPWtGDhNeJZX%2Faai3uK930D6ZqP0qXmVAI5Za4Czz8nwtutxyxOq1SguyYThtaAVFaYmF5bSrGmjsv%2FEXchd8A9KgGfAh7PiZMV2dXAncJZW5IX3JFIjPZPB2jbOfJbeuXJ0PjL3jOdU35Fh%2BlNFjtIAOWXkLTU1vOeNAGHiG37P%2BMi6QrrVggN1miUo8BVNQQnCftSa5BhP3poYc4oq3FuR6%2B24gp3i%2FKvj4poaRhxnWfyqbdfthLkCQLVCB%2FyTDa90qpzwqu4%3D",
       "image": "https://i.ebayimg.com/images/g/e10AAeSwOMJqoz8F/s-l225.jpg",
       "ref_image": "",
       "target_gbp": null,
@@ -9950,10 +9957,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 27.7
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 28.27
@@ -10189,6 +10192,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 32.39
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 32.01
         }
       ]
     },
@@ -10197,21 +10204,21 @@
       "name": "Onix (JP)",
       "set": "JP Vending series \u00b7 glossy",
       "note": "JP vending",
-      "median_gbp": 71,
+      "median_gbp": 70,
       "cheapest_gbp": 5,
       "auction": null,
       "bin": {
-        "count": 31,
-        "median_gbp": 71,
+        "count": 38,
+        "median_gbp": 70,
         "cheapest_gbp": 5,
-        "url": "https://www.ebay.co.uk/itm/205793185331?_skw=Onix+Japanese+vending+glossy+Pokemon&hash=item2fea3ace33:g:XjQAAeSwYdBo8715&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI3HJNe6bAu3sHYpsRaxQeVRzOneCe1WreEGb1H6mjTTu2q9NoYRPlvQWsoGGiFwiriSpNJ52r8rmzM4kTU6H9hLddCwjHlCxL6gJliNFuMSANzkhttYfc4hVr5TtX8gVwbpO9HhjQyHuVQXNBmk6qdepnbwOAiH%2B5DK%2F6gQD2PrvcwXGAOB7uVSzt0wUBUVe9S3THNK9kHJ0eFdpKGEFNOsPrQLYzzPGtSGwx55lpAhA%2FALu4fCk30jT6XRIdMV9h%2FrW04zjMCUdqansVPtpccHbWnRVGcPpV4HUYTjOe6i8e%2Btu1st9K5SCxL5QpRfTs%3D",
+        "url": "https://www.ebay.co.uk/itm/205793185331?_skw=Onix+Japanese+vending+glossy+Pokemon&hash=item2fea3ace33:g:XjQAAeSwYdBo8715&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI3HJNe6bAu3sHYpsRaxQeVRzOneCe1WreEGb1H6mjTTu2q9NoYRPlvQWsoGGiFwiriSpNJ52r8rmzM4kTU6H9hLddCwjHlCxL6gJliNFuMSANzkhttYfc4hVr5TtX8gVxhPGygV8NrWFI1j6JJHXp9znxUZhXBwxUxF16WUCXJwLfMf8CNZv5TjJPjhKKoYV2UOkqcqO5iZLEXTC2QfHB7R6ejJE185%2BxyfPN5qHkJx%2FFVUyRTumR8fijA5T7DD9Lg%2FPjoeF1mFkBYH14SZLzkMVfC1nxmtq5R7F8EGn%2FX7S3k2LTMfQnXqCQQHCpFEjY%3D",
         "bids": 0,
         "ends": ""
       },
-      "listings": 31,
-      "deal_count": 4,
+      "listings": 38,
+      "deal_count": 5,
       "best_discount_pct": 93,
-      "best_url": "https://www.ebay.co.uk/itm/205793185331?_skw=Onix+Japanese+vending+glossy+Pokemon&hash=item2fea3ace33:g:XjQAAeSwYdBo8715&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI3HJNe6bAu3sHYpsRaxQeVRzOneCe1WreEGb1H6mjTTu2q9NoYRPlvQWsoGGiFwiriSpNJ52r8rmzM4kTU6H9hLddCwjHlCxL6gJliNFuMSANzkhttYfc4hVr5TtX8gVwbpO9HhjQyHuVQXNBmk6qdepnbwOAiH%2B5DK%2F6gQD2PrvcwXGAOB7uVSzt0wUBUVe9S3THNK9kHJ0eFdpKGEFNOsPrQLYzzPGtSGwx55lpAhA%2FALu4fCk30jT6XRIdMV9h%2FrW04zjMCUdqansVPtpccHbWnRVGcPpV4HUYTjOe6i8e%2Btu1st9K5SCxL5QpRfTs%3D",
+      "best_url": "https://www.ebay.co.uk/itm/205793185331?_skw=Onix+Japanese+vending+glossy+Pokemon&hash=item2fea3ace33:g:XjQAAeSwYdBo8715&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI3HJNe6bAu3sHYpsRaxQeVRzOneCe1WreEGb1H6mjTTu2q9NoYRPlvQWsoGGiFwiriSpNJ52r8rmzM4kTU6H9hLddCwjHlCxL6gJliNFuMSANzkhttYfc4hVr5TtX8gVxhPGygV8NrWFI1j6JJHXp9znxUZhXBwxUxF16WUCXJwLfMf8CNZv5TjJPjhKKoYV2UOkqcqO5iZLEXTC2QfHB7R6ejJE185%2BxyfPN5qHkJx%2FFVUyRTumR8fijA5T7DD9Lg%2FPjoeF1mFkBYH14SZLzkMVfC1nxmtq5R7F8EGn%2FX7S3k2LTMfQnXqCQQHCpFEjY%3D",
       "image": "https://i.ebayimg.com/images/g/XjQAAeSwYdBo8715/s-l225.jpg",
       "ref_image": "",
       "target_gbp": null,
@@ -10225,10 +10232,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 70.04
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 73.65
@@ -10464,6 +10467,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 70.57
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 70.4
         }
       ]
     },
@@ -10472,21 +10479,21 @@
       "name": "Seadra",
       "set": "JP Vending series \u00b7 glossy",
       "note": "JP vending",
-      "median_gbp": 66,
+      "median_gbp": 65,
       "cheapest_gbp": 55,
       "auction": null,
       "bin": {
-        "count": 19,
-        "median_gbp": 66,
+        "count": 18,
+        "median_gbp": 65,
         "cheapest_gbp": 55,
-        "url": "https://www.ebay.com/itm/840155941191?_skw=Seadra+Japanese+vending+glossy+Pokemon&hash=itemc39d324947:g:1XQAAeSwuURrAz1~&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI%2FALmBPYCVWe7ZobzTCqGjufrmFnOBOCSBeMmqyz4M1wWPZsWbMsvDmkhzs1nJXyxM%2Ff3KF4U8VwA4mUyc6D27bgBc%2FMUtCuc5lXApoSFHluKpb8Ou2qJ37zx3GASQBPy1Rr%2FqSQgBvfElpZJjEKN1bnWyHZEQV1r4sPJwkTuXG800GEJ3lVhRVXOe5hJHKsfh8y9LnojiS1uPeEd7xRDg077DjnFyUMiF9Q3PD3qPIl9GN6IkWdRrGVV0e8XRtpgpkhVFpUr%2BSu08iNE%2FWq4sT9w%2FkKaRl3g7x23Vu2Kc%2BpDlEWMoqznMjH9p5Qv0kH8%3D",
+        "url": "https://www.ebay.com/itm/840155941191?_skw=Seadra+Japanese+vending+glossy+Pokemon&hash=itemc39d324947:g:1XQAAeSwuURrAz1~&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI%2FALmBPYCVWe7ZobzTCqGjufrmFnOBOCSBeMmqyz4M1wWPZsWbMsvDmkhzs1nJXyxM%2Ff3KF4U8VwA4mUyc6D27bgBc%2FMUtCuc5lXApoSFHluKpb8Ou2qJ37zx3GASQBPzxtNlVXjZmdX8rKAnZ%2BbU2PdAtMmZod%2BO7CaEA%2B1ZfoqZbC7UAfOOxbPHdeQg0wKkEYakDoD%2BVCtRu34qr3islXCb%2FtTm2vsyGsh4oQQx7MGQImP8vte5WqaJB7BcGwUJ21k21hMQetIPgM%2BX9TIpfNm6rk2%2FVKS13quanrSBPxa7nKvh9MpbXp8nch4uhhn4%3D",
         "bids": 0,
         "ends": ""
       },
-      "listings": 19,
+      "listings": 18,
       "deal_count": 0,
       "best_discount_pct": 0,
-      "best_url": "https://www.ebay.com/itm/840155941191?_skw=Seadra+Japanese+vending+glossy+Pokemon&hash=itemc39d324947:g:1XQAAeSwuURrAz1~&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI%2FALmBPYCVWe7ZobzTCqGjufrmFnOBOCSBeMmqyz4M1wWPZsWbMsvDmkhzs1nJXyxM%2Ff3KF4U8VwA4mUyc6D27bgBc%2FMUtCuc5lXApoSFHluKpb8Ou2qJ37zx3GASQBPy1Rr%2FqSQgBvfElpZJjEKN1bnWyHZEQV1r4sPJwkTuXG800GEJ3lVhRVXOe5hJHKsfh8y9LnojiS1uPeEd7xRDg077DjnFyUMiF9Q3PD3qPIl9GN6IkWdRrGVV0e8XRtpgpkhVFpUr%2BSu08iNE%2FWq4sT9w%2FkKaRl3g7x23Vu2Kc%2BpDlEWMoqznMjH9p5Qv0kH8%3D",
+      "best_url": "https://www.ebay.com/itm/840155941191?_skw=Seadra+Japanese+vending+glossy+Pokemon&hash=itemc39d324947:g:1XQAAeSwuURrAz1~&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI%2FALmBPYCVWe7ZobzTCqGjufrmFnOBOCSBeMmqyz4M1wWPZsWbMsvDmkhzs1nJXyxM%2Ff3KF4U8VwA4mUyc6D27bgBc%2FMUtCuc5lXApoSFHluKpb8Ou2qJ37zx3GASQBPzxtNlVXjZmdX8rKAnZ%2BbU2PdAtMmZod%2BO7CaEA%2B1ZfoqZbC7UAfOOxbPHdeQg0wKkEYakDoD%2BVCtRu34qr3islXCb%2FtTm2vsyGsh4oQQx7MGQImP8vte5WqaJB7BcGwUJ21k21hMQetIPgM%2BX9TIpfNm6rk2%2FVKS13quanrSBPxa7nKvh9MpbXp8nch4uhhn4%3D",
       "image": "https://i.ebayimg.com/images/g/1XQAAeSwuURrAz1~/s-l225.jpg",
       "ref_image": "",
       "target_gbp": null,
@@ -10500,10 +10507,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 64.95
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 65.04
@@ -10739,6 +10742,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 65.86
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 65.33
         }
       ]
     },
@@ -10748,12 +10755,12 @@
       "set": "JP VS series \u00b7 1st Ed",
       "note": "JP VS, no EN",
       "median_gbp": 74,
-      "cheapest_gbp": 67,
+      "cheapest_gbp": 66,
       "auction": null,
       "bin": {
         "count": 5,
         "median_gbp": 74,
-        "cheapest_gbp": 67,
+        "cheapest_gbp": 66,
         "url": "https://www.ebay.com/itm/389262395467?_skw=Janine%27s+Arbok+VS+Japanese+1st+Edition&hash=item5aa1d8c84b:g:~0QAAeSw38Nq6xif",
         "bids": 0,
         "ends": ""
@@ -10766,19 +10773,15 @@
       "ref_image": "",
       "target_gbp": null,
       "cost": {
-        "card_gbp": 67,
+        "card_gbp": 66,
         "ship_gbp": 11,
         "tax_uk_gbp": 0,
         "tax_sg_gbp": 7,
-        "total_uk_gbp": 78,
-        "total_sg_gbp": 85,
+        "total_uk_gbp": 77,
+        "total_sg_gbp": 84,
         "source": "JP"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 66.59
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 61.28
@@ -11014,6 +11017,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 74.49
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 74.31
         }
       ]
     },
@@ -11022,38 +11029,34 @@
       "name": "Janine's Weezing",
       "set": "JP VS series \u00b7 1st Ed",
       "note": "JP VS, no EN",
-      "median_gbp": 114,
-      "cheapest_gbp": 71,
+      "median_gbp": 110,
+      "cheapest_gbp": 70,
       "auction": null,
       "bin": {
-        "count": 22,
-        "median_gbp": 114,
-        "cheapest_gbp": 71,
+        "count": 25,
+        "median_gbp": 110,
+        "cheapest_gbp": 70,
         "url": "https://www.ebay.com/itm/388830018432?_skw=Janine%27s+Weezing+VS+Japanese+1st+Edition&hash=item5a88133b80:g:vgkAAeSw5adq7dc3",
         "bids": 0,
         "ends": ""
       },
-      "listings": 22,
+      "listings": 25,
       "deal_count": 2,
-      "best_discount_pct": 38,
+      "best_discount_pct": 36,
       "best_url": "https://www.ebay.com/itm/388830018432?_skw=Janine%27s+Weezing+VS+Japanese+1st+Edition&hash=item5a88133b80:g:vgkAAeSw5adq7dc3",
       "image": "https://i.ebayimg.com/images/g/vgkAAeSw5adq7dc3/s-l225.jpg",
       "ref_image": "",
       "target_gbp": null,
       "cost": {
-        "card_gbp": 71,
+        "card_gbp": 70,
         "ship_gbp": 11,
         "tax_uk_gbp": 0,
         "tax_sg_gbp": 7,
-        "total_uk_gbp": 82,
+        "total_uk_gbp": 81,
         "total_sg_gbp": 89,
         "source": "JP"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 91.84
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 91.96
@@ -11289,6 +11292,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 113.58
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 109.53
         }
       ]
     },
@@ -11297,26 +11304,26 @@
       "name": "Janine's Shuckle",
       "set": "JP VS series \u00b7 1st Ed",
       "note": "JP VS, no EN",
-      "median_gbp": 216,
-      "cheapest_gbp": 157,
+      "median_gbp": 196,
+      "cheapest_gbp": 156,
       "auction": null,
       "bin": {
-        "count": 17,
-        "median_gbp": 216,
-        "cheapest_gbp": 157,
-        "url": "https://www.ebay.com/itm/137905937879?_skw=Janine%27s+Shuckle+VS+Japanese+1st+Edition&hash=item201bd59dd7:g:IxsAAeSwUnJq7QzM&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiKKSGGDb27kQmuSb5yph1eT0EvJW2AC2sg%2BiW5hEVTIWZOCR1FgC6kGYiIaExCoKarqxHKnCJk%2BGumau5piOO9fLt8EkgEDM37kk6955eTSHwFPNdV4tQgay9ndqjEiqLGmD9OusQt7ARig3RWxv43OFeiUNBWL9GnIY0jGzFuP02ox822PzqNfpDAqIWWi2Q9bu8%2F8nzKmZURjXgIG5%2FIxDPyW5nWrzXteRh379s3HDCpI%2FUAxVIu8kCq%2BCOsQAkQ4i1n3X9GOvDid6m2YuGqFvDPqjgD26B%2BZo3NcrYuE26Z1lWwogNKtFCn1soQSvFAU1V93clh5IizcyFo26bDw",
+        "count": 19,
+        "median_gbp": 196,
+        "cheapest_gbp": 156,
+        "url": "https://www.ebay.com/itm/137905937879?_skw=Janine%27s+Shuckle+VS+Japanese+1st+Edition&hash=item201bd59dd7:g:IxsAAeSwUnJq7QzM&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiKKSGGDb27kQmuSb5yph1eT0EvJW2AC2sg%2BiW5hEVTIWZOCR1FgC6kGYiIaExCoKarqxHKnCJk%2BGumau5piOO9fLt8EkgEDM37kk6955eTSHwFPNdV4tQgay9ndqjEiqLF2%2F0HGvqBsed3esvc%2FNmVPQtUQwMxJwN4nhHQnP2hjzGXGNwqM0WIbHImSbW9HS7BU%2By5NtyXrzBBCeqHHYnD0ZSh4HHqy6bXPpoJFJ25hRTSWeuWO5w%2BerouidDQLe3rsXcCKctNvFHzJ%2FyWJUssFF3T1lEig7C7mjEI3zJ3i3A94NElvNif5N%2BYNm8Xh%2B1X2j0uat3Ug7%2BuzBn9NW72w",
         "bids": 0,
         "ends": ""
       },
-      "listings": 17,
-      "deal_count": 1,
-      "best_discount_pct": 27,
-      "best_url": "https://www.ebay.com/itm/137905937879?_skw=Janine%27s+Shuckle+VS+Japanese+1st+Edition&hash=item201bd59dd7:g:IxsAAeSwUnJq7QzM&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiKKSGGDb27kQmuSb5yph1eT0EvJW2AC2sg%2BiW5hEVTIWZOCR1FgC6kGYiIaExCoKarqxHKnCJk%2BGumau5piOO9fLt8EkgEDM37kk6955eTSHwFPNdV4tQgay9ndqjEiqLGmD9OusQt7ARig3RWxv43OFeiUNBWL9GnIY0jGzFuP02ox822PzqNfpDAqIWWi2Q9bu8%2F8nzKmZURjXgIG5%2FIxDPyW5nWrzXteRh379s3HDCpI%2FUAxVIu8kCq%2BCOsQAkQ4i1n3X9GOvDid6m2YuGqFvDPqjgD26B%2BZo3NcrYuE26Z1lWwogNKtFCn1soQSvFAU1V93clh5IizcyFo26bDw",
+      "listings": 19,
+      "deal_count": 0,
+      "best_discount_pct": 0,
+      "best_url": "https://www.ebay.com/itm/137905937879?_skw=Janine%27s+Shuckle+VS+Japanese+1st+Edition&hash=item201bd59dd7:g:IxsAAeSwUnJq7QzM&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiKKSGGDb27kQmuSb5yph1eT0EvJW2AC2sg%2BiW5hEVTIWZOCR1FgC6kGYiIaExCoKarqxHKnCJk%2BGumau5piOO9fLt8EkgEDM37kk6955eTSHwFPNdV4tQgay9ndqjEiqLF2%2F0HGvqBsed3esvc%2FNmVPQtUQwMxJwN4nhHQnP2hjzGXGNwqM0WIbHImSbW9HS7BU%2By5NtyXrzBBCeqHHYnD0ZSh4HHqy6bXPpoJFJ25hRTSWeuWO5w%2BerouidDQLe3rsXcCKctNvFHzJ%2FyWJUssFF3T1lEig7C7mjEI3zJ3i3A94NElvNif5N%2BYNm8Xh%2B1X2j0uat3Ug7%2BuzBn9NW72w",
       "image": "https://i.ebayimg.com/images/g/IxsAAeSwUnJq7QzM/s-l225.jpg",
       "ref_image": "",
       "target_gbp": null,
       "cost": {
-        "card_gbp": 157,
+        "card_gbp": 156,
         "ship_gbp": 0,
         "tax_uk_gbp": 31,
         "tax_sg_gbp": 14,
@@ -11325,10 +11332,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 182.02
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 170.96
@@ -11564,6 +11567,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 215.64
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 195.58
         }
       ]
     },
@@ -11572,38 +11579,34 @@
       "name": "Psyduck (JP)",
       "set": "JP promo",
       "note": "JP promo - verify",
-      "median_gbp": 1695,
-      "cheapest_gbp": 6,
+      "median_gbp": 1738,
+      "cheapest_gbp": 18,
       "auction": null,
       "bin": {
-        "count": 31,
-        "median_gbp": 1695,
-        "cheapest_gbp": 6,
-        "url": "https://www.ebay.co.uk/itm/138008765561?_skw=Psyduck+Japanese+promo+Komiya+Pokemon&hash=item2021f6a479:g:MBoAAeSw7mhrIHnm&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJRvX%2BQjpU1EH4GTQUDVPvhIZPfun7uDmSDgc%2FKMYj8wbY89OAPkAcZxZUtYWmzsoNQlMaOs%2Fo8%2BpJe4Gc6rWoY3DldCDkBrQMAb1DarmbvF%2BPKbCs8Ul5eHTkbPFu%2Fhc7eFVH5xUoZvyQSI3YL7gOgUXHI5U4FpFZ16BellNMeF9JfhSB3kaf7A4%2By4hmmA7m%2B%2BUCsAkMYx2AbtO3iOFpLkJGk9AwvK%2BnrvSgvaIvgbLc7m%2FDKD8U6L9zOaCaEq8I8vei1mp6a6aKycILzqIJ%2FwOD8TcLKwBvsEdEz2yPCRBp3d2rRnHUfub%2FianYphjk%3D",
+        "count": 27,
+        "median_gbp": 1738,
+        "cheapest_gbp": 18,
+        "url": "https://www.ebay.co.uk/itm/326541132467?_skw=Psyduck+Japanese+promo+Komiya+Pokemon&hash=item4c075e42b3:g:VzEAAOSw1L5oBFyJ&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKS3rXdDqqBFSX4o1zKjy%2F3TKOCSQJcr%2B%2FA4ct9kHdgSr8Ec%2FE%2BbT1HiY1kuBg79qXWZ54Uu6UcuPv52KLQ4PK%2FwV9zHbq%2Fl4FLWhiP8as4AcX69WTM2e4IalKwCd65Xa41idq%2Fq0sPT4br4wPJOJNCkHo%2BDrjfA4XaccrIARl%2FfOAaByuE4Fh41vzrtXCp5nnRDf8lMuZJ90C7%2FlZlzyoXWlCPAU2HR1BL2GTD1nvZrYJTV%2F6jOibgFZipDR%2BdmVHDIjxfBqwd%2BFIRmGLoL15efBYJ5gSZX9KhrGkafmPOV9R0tgX0hcnf2Dxe7dRz%2Bvg%3D",
         "bids": 0,
         "ends": ""
       },
-      "listings": 31,
-      "deal_count": 13,
-      "best_discount_pct": 100,
-      "best_url": "https://www.ebay.co.uk/itm/138008765561?_skw=Psyduck+Japanese+promo+Komiya+Pokemon&hash=item2021f6a479:g:MBoAAeSw7mhrIHnm&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJRvX%2BQjpU1EH4GTQUDVPvhIZPfun7uDmSDgc%2FKMYj8wbY89OAPkAcZxZUtYWmzsoNQlMaOs%2Fo8%2BpJe4Gc6rWoY3DldCDkBrQMAb1DarmbvF%2BPKbCs8Ul5eHTkbPFu%2Fhc7eFVH5xUoZvyQSI3YL7gOgUXHI5U4FpFZ16BellNMeF9JfhSB3kaf7A4%2By4hmmA7m%2B%2BUCsAkMYx2AbtO3iOFpLkJGk9AwvK%2BnrvSgvaIvgbLc7m%2FDKD8U6L9zOaCaEq8I8vei1mp6a6aKycILzqIJ%2FwOD8TcLKwBvsEdEz2yPCRBp3d2rRnHUfub%2FianYphjk%3D",
-      "image": "https://i.ebayimg.com/images/g/MBoAAeSw7mhrIHnm/s-l225.jpg",
+      "listings": 27,
+      "deal_count": 7,
+      "best_discount_pct": 99,
+      "best_url": "https://www.ebay.co.uk/itm/326541132467?_skw=Psyduck+Japanese+promo+Komiya+Pokemon&hash=item4c075e42b3:g:VzEAAOSw1L5oBFyJ&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKS3rXdDqqBFSX4o1zKjy%2F3TKOCSQJcr%2B%2FA4ct9kHdgSr8Ec%2FE%2BbT1HiY1kuBg79qXWZ54Uu6UcuPv52KLQ4PK%2FwV9zHbq%2Fl4FLWhiP8as4AcX69WTM2e4IalKwCd65Xa41idq%2Fq0sPT4br4wPJOJNCkHo%2BDrjfA4XaccrIARl%2FfOAaByuE4Fh41vzrtXCp5nnRDf8lMuZJ90C7%2FlZlzyoXWlCPAU2HR1BL2GTD1nvZrYJTV%2F6jOibgFZipDR%2BdmVHDIjxfBqwd%2BFIRmGLoL15efBYJ5gSZX9KhrGkafmPOV9R0tgX0hcnf2Dxe7dRz%2Bvg%3D",
+      "image": "https://i.ebayimg.com/images/g/VzEAAOSw1L5oBFyJ/s-l225.jpg",
       "ref_image": "",
       "target_gbp": null,
       "cost": {
-        "card_gbp": 6,
-        "ship_gbp": 1,
+        "card_gbp": 18,
+        "ship_gbp": 0,
         "tax_uk_gbp": 0,
-        "tax_sg_gbp": 1,
-        "total_uk_gbp": 7,
-        "total_sg_gbp": 8,
-        "source": "GB"
+        "tax_sg_gbp": 2,
+        "total_uk_gbp": 18,
+        "total_sg_gbp": 19,
+        "source": "JP"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 1902.39
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 1945.46
@@ -11839,6 +11842,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 1694.87
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 1737.59
         }
       ]
     },
@@ -11875,10 +11882,6 @@
         "source": "US"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "median_gbp": 53.05
-        },
         {
           "date": "2026-10-25",
           "median_gbp": 74.76
@@ -12114,6 +12117,10 @@
         {
           "date": "2026-12-24",
           "median_gbp": 64.32
+        },
+        {
+          "date": "2026-12-25",
+          "median_gbp": 64.26
         }
       ]
     }
